@@ -48,7 +48,7 @@ const styles = {
   
   page: {
    
-    background: "linear-gradient(135deg, #667eea, #764ba2)",
+   
     display: "flex",
     justifyContent: "center",
     alignItems: "center"
@@ -57,7 +57,7 @@ const styles = {
   container: {
     width: "320px",
     padding: "25px",
-    backgroundColor: "#ffffff",
+    backgroundColor: "rgb(60, 115, 193)",
     borderRadius: "8px",
     boxShadow: "0 0 15px rgba(0,0,0,0.2)",
     textAlign: "center",
